@@ -1,6 +1,6 @@
 # apify tools
 
-small tools that turn websites into spreadsheets. they run on [apify](https://apify.com), so there's nothing to install.
+apify api's i built
 
 | tool | what it does | good for |
 |---|---|---|
