@@ -6,7 +6,7 @@ small programs that go get data so i don't have to.
 |---|---|---|
 | <img src="assets/shopify-scraper.png" width="44" alt=""><br>**[shopify&nbsp;scraper](https://github.com/jonkermoo/shopify-scraper)** | products from public shopify stores: prices, sale prices, sizes, colors, images, and stock counts where the store allows it | [apify](https://apify.com/datacrush/shopify-store-scraper) |
 | <img src="assets/greenhouse-jobs-scraper.png" width="44" alt=""><br>**[greenhouse&nbsp;jobs&nbsp;scraper](https://github.com/jonkermoo/greenhouse-jobs-scraper)** | open jobs from companies that hire through greenhouse: title, salary, location, dates and the full description | [apify](https://apify.com/datacrush/greenhouse-jobs-scraper) |
-| **[tailormade](https://github.com/jonkermoo/tailormade)**<br>team project | job postings from several job boards in one feed, scored against your saved searches | azure |
+| **[job&nbsp;crawler](https://github.com/jonkermoo/tailormade/tree/main/worker/crawler)** | new job postings from greenhouse, lever, adzuna and usajobs, cleaned into one format | azure |
 
 ## what comes back
 
